@@ -17,9 +17,10 @@ export const socials = [
 
 export const about = {
   paragraphs: [
-    "Trabalho como desenvolvedor há mais de seis anos, atuando em todo o ciclo do produto — da arquitetura de back-end à camada de interface. Meu foco principal está em aplicações web modernas com React, Next.js e TypeScript.",
-    "Acredito que bons produtos nascem da combinação entre detalhes de design e fundamentos técnicos sólidos. Por isso, valorizo performance, acessibilidade e código que outras pessoas conseguem manter com facilidade.",
-    "Fora do trabalho, gosto de estudar arquitetura de sistemas, contribuir com projetos open source e mentorar pessoas no início da carreira em tecnologia.",
+    "Desenvolvedor de Software com experiência na construção e evolução de aplicações web, atuando desde o desenvolvimento de interfaces até a criação de APIs e integrações entre sistemas.",
+    "Iniciei minha carreira desenvolvendo aplicações Front-End e, ao longo da minha trajetória, expandi minha atuação para o desenvolvimento Full Stack, trabalhando com React, Next.js, Node.js, TypeScript, PostgreSQL e Docker em projetos voltados para grandes empresas dos segmentos automotivo e varejo.",
+    "Atualmente atuo na Cognizant, integrando um projeto global do Google, onde colaboro com equipes internacionais em um ambiente de engenharia de grande escala. Participo da sustentação de aplicações, investigação de incidentes em produção, elaboração de documentação técnica e evolução contínua das ferramentas sob responsabilidade da equipe, seguindo processos maduros de desenvolvimento e colaboração.",
+    "Tenho grande interesse por Engenharia de Software, arquitetura de sistemas e desenvolvimento backend, buscando aprofundar continuamente meus conhecimentos em Java, Kotlin e ecossistemas voltados para aplicações distribuídas e de alta disponibilidade.",
   ],
   skills: [
     "TypeScript",
@@ -28,8 +29,16 @@ export const about = {
     "Node.js",
     "PostgreSQL",
     "Tailwind CSS",
-    "AWS",
     "Docker",
+    "Java",
+    "Kotlin",
+    "AdonisJS",
+    "MySQL",
+    "PHP",
+    "Zend Framework",
+    "jQuery",
+    "HTML",
+    "CSS",
   ],
 }
 
