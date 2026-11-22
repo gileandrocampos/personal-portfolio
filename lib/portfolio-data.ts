@@ -4,7 +4,7 @@ export const profile = {
   location: "São Paulo, Brasil",
   email: "ola@campos.dev",
   intro:
-    "Sou desenvolvedor de software com foco em construir produtos web acessíveis, rápidos e bem pensados. Gosto do ponto de encontro entre engenharia sólida e design cuidadoso.",
+    "Ajudo empresas a tirar projetos digitais do papel e a evoluir sites, aplicações web e integrações, do front-end às APIs. Colaboro com clientes e equipes de produto para entregar soluções acessíveis, confiáveis e alinhadas às necessidades de cada negócio.",
   available: true,
 }
 
