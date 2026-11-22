@@ -17,10 +17,8 @@ export const socials = [
 
 export const about = {
   paragraphs: [
-    "Desenvolvedor de Software com experiência na construção e evolução de aplicações web, atuando desde o desenvolvimento de interfaces até a criação de APIs e integrações entre sistemas.",
-    "Iniciei minha carreira desenvolvendo aplicações Front-End e, ao longo da minha trajetória, expandi minha atuação para o desenvolvimento Full Stack, trabalhando com React, Next.js, Node.js, TypeScript, PostgreSQL e Docker em projetos voltados para grandes empresas dos segmentos automotivo e varejo.",
-    "Atualmente atuo na Cognizant, integrando um projeto global do Google, onde colaboro com equipes internacionais em um ambiente de engenharia de grande escala. Participo da sustentação de aplicações, investigação de incidentes em produção, elaboração de documentação técnica e evolução contínua das ferramentas sob responsabilidade da equipe, seguindo processos maduros de desenvolvimento e colaboração.",
-    "Tenho grande interesse por Engenharia de Software, arquitetura de sistemas e desenvolvimento backend, buscando aprofundar continuamente meus conhecimentos em Java, Kotlin e ecossistemas voltados para aplicações distribuídas e de alta disponibilidade.",
+    "Sou Desenvolvedor de Software com experiência na construção e evolução de aplicações web, de interfaces a APIs e integrações. Atuei em soluções para grandes marcas dos setores automotivo e varejista, contribuindo para experiências digitais e processos de captação de leads.",
+    "Atualmente, na Cognizant, integro um projeto global do Google, colaborando com equipes internacionais para sustentar ferramentas internas, investigar incidentes em produção e manter documentação técnica. Tenho interesse em engenharia de software, arquitetura de sistemas e desenvolvimento backend, especialmente em sistemas distribuídos e no ecossistema Java e Kotlin.",
   ],
   skills: [
     "TypeScript",
