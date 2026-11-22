@@ -32,7 +32,11 @@ export function ExperienceSection() {
               </div>
 
               <p className="mt-3 max-w-2xl text-pretty leading-relaxed text-muted-foreground">
-                {exp.description}
+                {
+                  exp.description.map((desc, i) => (
+                    <span key={i}>{desc}<br/><br/></span>
+                  ))
+                } 
               </p>
 
               <ul className="mt-4 flex flex-wrap gap-2">

@@ -44,28 +44,37 @@ export const about = {
 
 export const experiences = [
   {
-    period: "2023 — Presente",
-    role: "Engenheiro de Software Sênior",
-    company: "Vertex Labs",
-    description:
-      "Lidero o desenvolvimento da plataforma de analytics, definindo a arquitetura de front-end e padrões de componentes usados por todo o time de produto.",
-    stack: ["Next.js", "TypeScript", "PostgreSQL", "AWS"],
+    period: "Jun. 2025 — Presente",
+    role: "Desenvolvedor de Software Júnior",
+    company: "Cognizant",
+    description: [
+      "Selecionado para atuar em um projeto global do Google, colaborando com equipes internacionais em um ambiente de engenharia distribuído.",
+      "Sustento e evoluo ferramentas internas, corrigindo bugs em produção para manter a estabilidade das aplicações e criando playbooks técnicos para apoiar a operação e padronizar processos.",
+      "Colaboro com equipes da Cognizant e do Google em refinamentos, discussões técnicas e cerimônias ágeis, contribuindo para aplicações de grande escala com testes automatizados e integração contínua.",
+    ],
+    stack: ["Testes automatizados", "Integração contínua"],
   },
   {
-    period: "2021 — 2023",
-    role: "Desenvolvedor Full Stack",
-    company: "Nimbus Tecnologia",
-    description:
-      "Construí APIs e interfaces para um SaaS B2B, melhorando o tempo de carregamento das telas principais em 40% e implementando o design system interno.",
-    stack: ["React", "Node.js", "GraphQL", "Docker"],
+    period: "Set. 2023 — Jun. 2025",
+    role: "Desenvolvedor de Software",
+    company: "AtivGreen",
+    description: [
+      "Efetivado após o estágio, desenvolvi aplicações e interfaces responsivas para landing pages, formulários e sites institucionais de grandes marcas, incluindo Mercado Livre, GWM, BYD e BMW; também contribuí para a evolução do portal da GWM no Mercado Livre.",
+      "Criei APIs e integrações para processar leads e solicitações de financiamento e conectá-los a sistemas de CRM. Também modernizei um sistema legado em PHP e Zend Framework, substituindo funcionalidades em PHP e jQuery por JavaScript.",
+      "Colaborei em revisões de código e discussões técnicas, usando Docker no ambiente de desenvolvimento e apoiando publicações em servidores Linux.",
+    ],
+    stack: ["React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "SASS", "Bootstrap", "Node.js", "AdonisJS", "PostgreSQL", "MySQL", "PHP", "Zend Framework", "Docker"],
   },
   {
-    period: "2019 — 2021",
-    role: "Desenvolvedor Front-end",
-    company: "Estúdio Marés",
-    description:
-      "Desenvolvi sites e aplicações para clientes de diversos setores, com forte ênfase em performance, responsividade e acessibilidade.",
-    stack: ["JavaScript", "React", "SCSS"],
+    period: "Jan. 2023 — Set. 2023",
+    role: "Estagiário de TI",
+    company: "AtivGreen",
+    description:[
+      "Desenvolvi e mantive landing pages e o site institucional, transformando protótipos do Figma em interfaces responsivas e aprimorando funcionalidades e componentes.",
+      "Criei templates de e-mail marketing em HTML, buscando compatibilidade com diferentes clientes de e-mail em campanhas de empresas como Mercado Livre e iFood.",
+      "Prestei suporte técnico interno, configurando softwares, equipamentos e VPN e ajudando a resolver incidentes de usuários e infraestrutura.",
+    ],
+    stack: ["JavaScript", "React", "SCSS", "HTML", "Bootstrap", "Figma", "CSS", "PHP", "Zend Framework", "VPN Access"],
   },
 ]
 
