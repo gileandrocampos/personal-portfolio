@@ -16,6 +16,8 @@ export function ProjectsSection() {
           <a
             key={project.title}
             href={project.href}
+            target="_blank"
+            rel="noopener noreferrer"
             className="group flex flex-col"
           >
             <div className="overflow-hidden rounded-xl border border-border bg-secondary">
@@ -25,6 +27,7 @@ export function ProjectsSection() {
                 width={720}
                 height={480}
                 className="aspect-[3/2] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                loading="eager"
               />
             </div>
 

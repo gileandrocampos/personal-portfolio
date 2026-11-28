@@ -78,36 +78,12 @@ export const experiences = [
 
 export const projects = [
   {
-    title: "Atlas Analytics",
+    title: "DOM Barber Cub",
     description:
-      "Plataforma de analytics em tempo real com dashboards configuráveis e relatórios automatizados.",
-    image: "/projects/project-dashboard.png",
-    tags: ["Next.js", "TypeScript", "PostgreSQL"],
-    href: "#",
-  },
-  {
-    title: "Loja Maré",
-    description:
-      "Aplicativo de e-commerce mobile-first com checkout otimizado e busca instantânea.",
-    image: "/projects/project-mobile.png",
-    tags: ["React", "Node.js", "Stripe"],
-    href: "#",
-  },
-  {
-    title: "Campanha Aurora",
-    description:
-      "Landing page editorial de alta conversão para o lançamento de um produto de tecnologia.",
-    image: "/projects/project-landing.png",
-    tags: ["Next.js", "Tailwind CSS"],
-    href: "#",
-  },
-  {
-    title: "Sistema Núcleo",
-    description:
-      "Design system e biblioteca de componentes acessíveis usados por múltiplos times.",
-    image: "/projects/project-design-system.png",
-    tags: ["React", "Storybook", "TypeScript"],
-    href: "#",
+      "Site institucional para o DOM Barber Cub.",
+    image: "/projects/dom-barber-club_project.png",
+    tags: ["Next.js", "TypeScript", "Shadcn UI", "Tailwind CSS"],
+    href: "https://dom-barber-club-beta.vercel.app",
   },
 ]
 
