@@ -89,31 +89,24 @@ export const projects = [
 
 export const education = [
   {
-    period: "2015 — 2019",
-    title: "Bacharelado em Ciência da Computação",
-    place: "Universidade Federal de São Paulo",
+    period: "2022 - 2024",
+    title: "Tecnólogo em Análise e Desenvolvimento de Sistemas",
+    place: "Universidade Paulista (UNIP)",
     description:
-      "Formação com ênfase em engenharia de software, estruturas de dados e sistemas distribuídos.",
+      "Curso superior de tecnologia em análise e desenvolvimento de sistemas",
   },
   {
-    period: "2022",
-    title: "Especialização em Arquitetura de Software",
-    place: "Rocketseat",
+    period: "2024",
+    title: "Boostrap 5 do Básico ao Avançado (Com 4 projetos)",
+    place: "Udemy - Matheus Battisti, Hora de Codar",
     description:
-      "Aprofundamento em padrões de arquitetura, microsserviços e boas práticas de escalabilidade.",
+      "Aprofundamento em Bootstrap 5, incluindo componentes, utilitários e boas práticas de desenvolvimento front-end.",
   },
   {
-    period: "2021",
-    title: "Certificação AWS Solutions Architect",
-    place: "Amazon Web Services",
+    period: "2024 - 2025",
+    title: "HTML e CSS para Iniciantes (46 horas)",
+    place: "Origamid",
     description:
-      "Projeto e implementação de sistemas distribuídos e resilientes na nuvem AWS.",
-  },
-  {
-    period: "2020",
-    title: "Advanced React & GraphQL",
-    place: "Frontend Masters",
-    description:
-      "Curso avançado sobre padrões de React, performance e integração com GraphQL.",
-  },
-]
+      "Curso focado em fundamentos de HTML e CSS, com teoria e prática para criação de sites responsivos do zero usando Flexbox e Grid Layout, aplicado em projeto real.",
+  }
+] 
