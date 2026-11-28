@@ -2,17 +2,17 @@ export const profile = {
   name: "Campos",
   role: "Desenvolvedor de Software",
   location: "São Paulo, Brasil",
-  email: "ola@campos.dev",
+  email: "gileandro.dev@gmail.com",
   intro:
     "Ajudo empresas a tirar projetos digitais do papel e a evoluir sites, aplicações web e integrações, do front-end às APIs. Colaboro com clientes e equipes de produto para entregar soluções acessíveis, confiáveis e alinhadas às necessidades de cada negócio.",
   available: true,
 }
 
 export const socials = [
-  { label: "GitHub", handle: "@campos", href: "https://github.com" },
-  { label: "LinkedIn", handle: "in/campos", href: "https://linkedin.com" },
-  { label: "X / Twitter", handle: "@campos", href: "https://x.com" },
-  { label: "Email", handle: "ola@campos.dev", href: "mailto:ola@campos.dev" },
+  { label: "GitHub", handle: "@gileandrocampos", href: "https://github.com/gileandrocampos" },
+  { label: "LinkedIn", handle: "in/gileandrocampos", href: "https://linkedin.com/in/gileandrocampos" },
+  { label: "Instagram", handle: "@gileandro.campos", href: "https://instagram.com/gileandro.campos" },
+  { label: "Email", handle: "gileandro.dev@gmail.com", href: "mailto:gileandro.dev@gmail.com" },
 ]
 
 export const about = {
